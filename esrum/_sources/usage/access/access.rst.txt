@@ -42,7 +42,7 @@ get access,
 2. Email us at `SUND-CBMR-Esrum
    <mailto:cbmr-data-analytics@sund.ku.dk>`_, and include your UCPH ID
    and the IDs of your scientific project(s) from the `Project
-   Manager`_.
+   Manager`_. The projects are expected to be registered in your name.
 3. (Optional) To get access to human cohort data managed by the Data
    Analytics Platform, follow the instructions on the
    :ref:`p_human_cohorts` page. You must have applied for access to
